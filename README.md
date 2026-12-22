@@ -1,3 +1,5 @@
 <p align="center">
-    kutay &lt;3
+    <samp>
+        kutay &lt;3
+    </samp>
 </p>
