@@ -1,5 +1,3 @@
 <p align="center">
-  <samp>
-    <strong>7\</strong>
-  </samp>
+    7\ . kty
 </p>
