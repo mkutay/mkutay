@@ -1,5 +1,3 @@
 <p align="center">
-  <samp>
-    7\
-  </samp>
+  <strong>7\</strong>
 </p>
